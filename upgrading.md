@@ -188,6 +188,8 @@ Upgrading from 2.0 to 2.1 can be done by:
 
 0. If enabled replace the `m_regex_pcre` module with the `regex_pcre2` module.
 
+0. If enabled replace the `m_regex_tre` module with the `regex_stdlib` module.
+
 0. If enabled remove the `m_redis` module.
 
 0. If enabled replace the `m_sasl` module with the `ns_sasl`, `ns_sasl_anonymous`, `ns_sasl_external`, and `ns_sasl_plain` modules ([example](https://github.com/anope/anope/blob/2.1.18/data/nickserv.example.conf#L636-L652)).
@@ -196,7 +198,7 @@ Upgrading from 2.0 to 2.1 can be done by:
 
 0. If enabled update `{ssl_openssl}:cert` and `{ssl_openssl}:key` to be relative to the config directory.
 
-0. If enabled replace `{webcpanel}:template` with `{webcpanel}:template_dir` ([example](https://github.com/anope/anope/blob/2.1.4/data/modules.example.conf#L777-L781)).
+0. If enabled remove the `webcpanel` module.
 
 0. If enabled replace the `m_xmlrpc` module with the `xmlrpc` extra module or migrate to the `jsonrpc` module ([example](https://github.com/anope/anope/blob/2.1.12/data/modules.example.conf#L788-L818)).
 
