@@ -198,7 +198,7 @@ Upgrading from 2.0 to 2.1 can be done by:
 
 0. If enabled update `{ssl_openssl}:cert` and `{ssl_openssl}:key` to be relative to the config directory.
 
-0. If enabled remove the `webcpanel` module.
+0. If enabled remove the `webcpanel` module. If you really can not go without this module it is now maintained in its own repository, [here](https://github.com/anope/webcpanel).
 
 0. If enabled replace the `m_xmlrpc` module with the `xmlrpc` extra module or migrate to the `jsonrpc` module ([example](https://github.com/anope/anope/blob/2.1.12/data/modules.example.conf#L788-L818)).
 

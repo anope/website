@@ -37,13 +37,14 @@ plugins:
 - jekyll-sitemap
 
 releases:
-  devel:
-    version: 2.1.29
-    date: 2026-12-13
-    news: /news/2026/anope-2129-release.html
-    source: https://github.com/anope/anope/archive/refs/tags/2.1.29.tar.gz
-    windows: https://github.com/anope/anope/releases/download/2.1.29/anope-2.1.29.exe
-  stable:
+  - name: Development
+    version: 2.2.0-rc1
+    date: 2026-12-31
+    news: /news/2026/anope-220rc1-release.html
+    source: https://github.com/anope/anope/archive/refs/tags/2.2.0-rc1.tar.gz
+    windows: https://github.com/anope/anope/releases/download/2.2.0-rc1/anope-2.2.0-rc1.exe
+
+  - name: Stable
     version: 2.0.21
     date: 2026-11-22
     news: /news/2026/anope-2021-release.html

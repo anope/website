@@ -12,16 +12,12 @@ redirect_from:
   <p>Anope is available in two flavors: Stable and Development. The stable version has been tested for months and is as stable as a rock, while the development version gets new features added constantly and allows you to enjoy the future of services today. </p>
   <br>
   <ul>
-    {% assign type = "Stable" %}
-    {% assign release = site.releases.stable %}
+    {% for release in site.releases %}
     {% include release.html %}
-
-    {% assign type = "Development" %}
-    {% assign release = site.releases.devel %}
-    {% include release.html %}
+    {% endfor %}
     <br>
     <li>
-      <span>Old releases available <a href="https://github.com/anope/anope/releases">here</a>.</span>
+      <span>Other releases available <a href="https://github.com/anope/anope/releases">here</a>.</span>
     </li>
   </ul>
   <br>
